@@ -13,7 +13,7 @@ let spineData;
 const idleAnimation = {
 	track: 4,
 	minDelay: 45,
-	maxDelay: 60,
+	maxDelay: 50,
 	mixIn: 0.2,
 	mixOut: 0.3,
 	blocksInteraction: true
