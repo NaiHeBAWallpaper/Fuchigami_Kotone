@@ -1,3 +1,5 @@
+![Fuchigami Kotone wallpaper preview](assets/loading.jpg)
+
 # Fuchigami Kotone
 
 A Blue Archive web wallpaper for Wallpaper Engine.
